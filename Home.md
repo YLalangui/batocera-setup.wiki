@@ -13,3 +13,4 @@ Hardware and software:
 Please follow the next sections to install batocera OS taking into account the hardware and software defined in the previous paragraph.
 
 1. Set up Batocera O.S. with GPU
+2. Bios installation
